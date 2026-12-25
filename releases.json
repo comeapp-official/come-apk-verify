@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "product": "COME APK",
+  "official_domain": "come.app",
+  "official_page": "https://come.app/app/",
+  "official_download_host": "come.app/downloads",
+  "latest_version": "1.14",
+  "releases": [
+    {
+      "version": "1.14",
+      "filename": "Come.apk",
+      "platform": "Android",
+      "size_bytes": 3341020,
+      "size_display": "3.19 MB",
+      "sha256": "ab4200ba081f53a1f2db32cf59dc6bc5045626a1b25264283dc8023b4122178c",
+      "sha256_prefix": "ab4200ba081f53a1",
+      "checked_date": "2026-12-25",
+      "official_page": "https://come.app/app/",
+      "notes": "Current official Android package published on come.app."
+    }
+  ]
+}
