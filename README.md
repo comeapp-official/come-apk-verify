@@ -4,7 +4,7 @@
 [![Release](https://img.shields.io/github/v/release/comeapp-official/come-apk-verify?display_name=tag)](https://github.com/comeapp-official/come-apk-verify/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Official checksum registry and zero-dependency verification tools for **Come.apk** ([come.app/app/](https://come.app/app/)).
+Official checksum registry and zero-dependency verification tools for **COME APK** (`Come.apk`, [come.app/app/](https://come.app/app/)).
 
 Prefer a browser check without running commands? Use the zero-upload **[Online Local SHA-256 Verifier](https://comeapp-official.github.io/#apk-verify)** (computes the digest locally via Web Crypto API).
 
