@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "come-apk-verify"
+version = "1.14.0"
+description = "Official Come.apk release checksum manifest and zero-dependency SHA-256 verification CLI for come.app"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "Come App Maintainers", email = "support@come.app" }
+]
+keywords = ["android", "apk", "sha256", "checksum", "verification", "cricket"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security :: Cryptography",
+  "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://come.app/app/"
+Documentation = "https://comeapp-official.github.io/#apk-verify"
+Repository = "https://github.com/comeapp-official/come-apk-verify"
+Issues = "https://github.com/comeapp-official/come-apk-verify/issues"
+
+[project.scripts]
+come-apk-verify = "verify_apk:main"
+
+[tool.setuptools]
+py-modules = ["verify_apk"]
