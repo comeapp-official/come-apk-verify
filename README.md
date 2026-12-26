@@ -4,7 +4,7 @@
 [![Release](https://img.shields.io/github/v/release/comeapp-official/come-apk-verify?display_name=tag)](https://github.com/comeapp-official/come-apk-verify/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Official checksum registry and zero-dependency verification tools for **COME APK** (`Come.apk`, [come.app/app/](https://come.app/app/)).
+Official checksum registry and zero-dependency verification tools for **COME APK** (`Come.apk`).
 
 Prefer a browser check without running commands? Use the zero-upload **[Online Local SHA-256 Verifier](https://comeapp-official.github.io/#apk-verify)** (computes the digest locally via Web Crypto API).
 
@@ -19,9 +19,9 @@ When installing an Android package directly outside an app store, verifying the 
 | Platform | Android |
 | Exact Size | `3,341,020` bytes (`3.19 MB`) |
 | SHA-256 | `ab4200ba081f53a1f2db32cf59dc6bc5045626a1b25264283dc8023b4122178c` |
-| Official Page | [https://come.app/app/](https://come.app/app/) |
+| Setup & Specs | [https://come.app/app/](https://come.app/app/) |
 
-> **Note:** This repository publishes verification metadata and scripts only; it does not redistribute `.apk` binaries. Always download `Come.apk` directly from [come.app](https://come.app/).
+> **Note:** This repository publishes verification metadata and scripts only; it does not redistribute `.apk` binaries. Download `Come.apk` directly from [come.app](https://come.app/).
 
 ## Quick Usage
 
@@ -61,9 +61,9 @@ bash scripts/verify.sh /path/to/Come.apk
 python3 -m unittest discover -s tests -v
 ```
 
-## Security & Official Support
+## Security
 
-If you encounter a counterfeit package or mismatched checksum claiming to be Come, see [SECURITY.md](SECURITY.md) or check the official installation notes at [https://come.app/app/](https://come.app/app/).
+If you encounter a counterfeit package or mismatched checksum claiming to be Come, follow the reporting instructions in [SECURITY.md](SECURITY.md).
 
 ## License
 
